@@ -16,4 +16,9 @@ public class XxmApplication {
     public String hello() {
         return "Hello, Git!";
     }
+
+    @GetMapping("/ping")
+    public String ping() {
+        return "pong";
+    }
 }
