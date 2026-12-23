@@ -19,6 +19,10 @@ public class XxmApplication {
 
     @GetMapping("/ping")
     public String ping() {
-        return "pong";
+<<<<<<< HEAD
+        return "pong-dev";
+=======
+        return "pong-demo";
+>>>>>>> ping-conflict-demo
     }
 }
