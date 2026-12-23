@@ -19,6 +19,6 @@ public class XxmApplication {
 
     @GetMapping("/ping")
     public String ping() {
-        return "pong";
+        return "pong-dev";
     }
 }
